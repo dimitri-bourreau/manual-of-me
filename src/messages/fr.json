@@ -1,0 +1,238 @@
+{
+  "meta": {
+    "title": "Manual of Me",
+    "description": "Creez et partagez votre Manual of Me professionnel"
+  },
+  "header": {
+    "title": "Manual of Me"
+  },
+  "editor": {
+    "title": "Construisez votre manual",
+    "subtitle": "Remplissez autant ou aussi peu que vous le souhaitez. Tout est optionnel.",
+    "identity": {
+      "title": "Identite",
+      "name": "Votre nom",
+      "namePlaceholder": "ex. Marie Dupont",
+      "role": "Votre role",
+      "rolePlaceholder": "ex. Product Designer",
+      "pronouns": "Pronoms",
+      "pronounsPlaceholder": "ex. elle, il, iel"
+    },
+    "communication": {
+      "title": "Communication",
+      "preferredChannels": "Canaux preferes",
+      "channelOptions": {
+        "slack": "Slack / Teams",
+        "email": "Email",
+        "video": "Visio",
+        "inPerson": "En personne",
+        "phone": "Telephone"
+      },
+      "responseTime": "Temps de reponse habituel",
+      "responseOptions": {
+        "immediate": "En quelques minutes",
+        "withinHour": "Dans l'heure",
+        "sameDay": "Dans la journee",
+        "nextDay": "Le jour ouvrable suivant"
+      },
+      "meetingPreference": "Preference reunions",
+      "meetingOptions": {
+        "minimal": "Le moins possible",
+        "asNeeded": "Uniquement si necessaire",
+        "regular": "Des points reguliers, c'est bien",
+        "loveThem": "J'adore les reunions"
+      }
+    },
+    "workStyle": {
+      "title": "Style de travail",
+      "peakHours": "Heures de productivite maximale",
+      "peakOptions": {
+        "earlyMorning": "Tot le matin (6-9h)",
+        "morning": "Matinee (9-12h)",
+        "afternoon": "Apres-midi (12-17h)",
+        "evening": "Soiree (17-21h)",
+        "night": "Oiseau de nuit (21h+)"
+      },
+      "deepWorkNeeds": "Besoins en travail profond",
+      "deepWorkPlaceholder": "ex. J'ai besoin de 2-3h de concentration ininterrompue le matin",
+      "collaborationStyle": "Style de collaboration",
+      "collaborationOptions": {
+        "solo": "Plutot solo, on se sync quand il faut",
+        "pair": "J'adore le pair et le brainstorming",
+        "mixed": "Un bon mix des deux",
+        "async": "Je prefere la collaboration asynchrone"
+      }
+    },
+    "feedback": {
+      "title": "Feedback",
+      "giveFeedback": "Comment je donne du feedback",
+      "giveFeedbackPlaceholder": "ex. J'ai tendance a etre direct mais toujours avec bienveillance",
+      "receiveFeedback": "Comment je prefere recevoir du feedback",
+      "receiveFeedbackPlaceholder": "ex. J'apprecie le feedback ecrit pour pouvoir le digerer"
+    },
+    "values": {
+      "title": "Valeurs & Motivations",
+      "values": "Valeurs fondamentales",
+      "valueOptions": {
+        "transparency": "Transparence",
+        "autonomy": "Autonomie",
+        "collaboration": "Collaboration",
+        "creativity": "Creativite",
+        "impact": "Impact",
+        "growth": "Progression",
+        "balance": "Equilibre vie pro/perso",
+        "quality": "Qualite",
+        "empathy": "Empathie",
+        "innovation": "Innovation"
+      },
+      "motivations": "Ce qui me motive",
+      "motivationsPlaceholder": "ex. Resoudre des problemes complexes et voir l'impact de mon travail"
+    },
+    "strengths": {
+      "title": "Forces & Progression",
+      "strengths": "Mes forces",
+      "strengthOptions": {
+        "strategic": "Pensee strategique",
+        "communication": "Communication",
+        "technical": "Competences techniques",
+        "leadership": "Leadership",
+        "creativity": "Creativite",
+        "organization": "Organisation",
+        "empathy": "Empathie",
+        "problemSolving": "Resolution de problemes",
+        "adaptability": "Adaptabilite",
+        "mentoring": "Mentorat"
+      },
+      "growthAreas": "Axes de progression",
+      "growthOptions": {
+        "publicSpeaking": "Prise de parole en public",
+        "delegation": "Delegation",
+        "patience": "Patience",
+        "boundaries": "Poser des limites",
+        "networking": "Networking",
+        "writing": "Redaction technique",
+        "leadership": "Leadership",
+        "timeManagement": "Gestion du temps"
+      }
+    },
+    "quirks": {
+      "title": "A propos de moi",
+      "quirks": "Particularites & choses a savoir",
+      "quirksPlaceholder": "ex. Je pense a voix haute — ma premiere idee n'est pas toujours ma reponse finale",
+      "funFacts": "Fun facts",
+      "funFactsPlaceholder": "ex. Je suis un snob du cafe et j'ai un chat qui s'appelle Pixel"
+    },
+    "help": {
+      "title": "Travailler ensemble",
+      "howToHelpMe": "Comment m'aider",
+      "howToHelpMePlaceholder": "ex. Donnez-moi du contexte avant de me demander une decision",
+      "howICanHelpYou": "Comment je peux vous aider",
+      "howICanHelpYouPlaceholder": "ex. Je suis doue pour decomposer les problemes complexes"
+    },
+    "palette": {
+      "title": "Theme",
+      "choose": "Choisissez une palette de couleurs"
+    },
+    "photo": {
+      "title": "Photo",
+      "upload": "Importer une photo",
+      "remove": "Supprimer",
+      "notInLink": "Les photos ne sont pas incluses dans les liens partageables"
+    }
+  },
+  "preview": {
+    "title": "Apercu",
+    "empty": "Commencez a remplir le formulaire pour voir votre manuel prendre vie",
+    "communication": "Communication",
+    "workStyle": "Style de travail",
+    "feedback": "Feedback",
+    "values": "Valeurs & Motivations",
+    "strengths": "Forces & Progression",
+    "quirks": "A propos de moi",
+    "help": "Travailler ensemble",
+    "channels": "Canaux preferes",
+    "responseTime": "Temps de reponse",
+    "meetings": "Reunions",
+    "peakHours": "Heures de pic",
+    "deepWork": "Travail profond",
+    "collaboration": "Collaboration",
+    "giveFeedback": "Comment je donne du feedback",
+    "receiveFeedback": "Comment je recois du feedback",
+    "coreValues": "Valeurs fondamentales",
+    "motivations": "Motivations",
+    "myStrengths": "Forces",
+    "growthAreas": "Axes de progression",
+    "quirksLabel": "Choses a savoir",
+    "funFacts": "Fun facts",
+    "howToHelpMe": "Comment m'aider",
+    "howICanHelpYou": "Comment je peux vous aider"
+  },
+  "export": {
+    "downloadImage": "Telecharger en image",
+    "copyLink": "Copier le lien partageable",
+    "copied": "Lien copie dans le presse-papiers !",
+    "downloading": "Generation de l'image..."
+  },
+  "footer": {
+    "madeBy": "Fait par",
+    "legal": "Informations legales",
+    "cgv": "Conditions d'utilisation",
+    "mentions": "Mentions legales",
+    "allRightsReserved": "Tous droits reserves"
+  },
+  "legal": {
+    "cgv": {
+      "title": "Conditions generales d'utilisation",
+      "lastUpdated": "Derniere mise a jour : mars 2026",
+      "sections": {
+        "object": {
+          "title": "1. Objet",
+          "content": "Manual of Me est un outil en ligne gratuit permettant de creer et partager un manual personnel professionnel. Le service est fourni en l'etat, gratuitement, sans creation de compte necessaire."
+        },
+        "data": {
+          "title": "2. Donnees & Confidentialite",
+          "content": "Aucune donnee personnelle n'est collectee, stockee ou traitee sur nos serveurs. Toutes les donnees saisies par les utilisateurs restent exclusivement dans leur navigateur (parametres d'URL et session locale). Aucun cookie commercial, aucun traceur analytique et aucun partage de donnees avec des tiers. Les photos importees sont stockees uniquement dans la session du navigateur et ne sont jamais transmises a un serveur."
+        },
+        "intellectual": {
+          "title": "3. Propriete intellectuelle",
+          "content": "Le contenu genere par les utilisateurs via l'outil leur appartient entierement. L'interface, le design et le code source de l'outil restent la propriete intellectuelle de leur auteur."
+        },
+        "liability": {
+          "title": "4. Limitation de responsabilite",
+          "content": "Le service est fourni en l'etat, sans aucune garantie. L'auteur ne saurait etre tenu responsable de toute perte de donnees ou de toute consequence decoulant de l'utilisation de l'outil."
+        },
+        "modifications": {
+          "title": "5. Modifications",
+          "content": "Ces conditions peuvent etre mises a jour a tout moment. L'utilisation continue du service apres les modifications vaut acceptation des nouvelles conditions."
+        }
+      }
+    },
+    "mentions": {
+      "title": "Mentions legales",
+      "lastUpdated": "Derniere mise a jour : mars 2026",
+      "sections": {
+        "editor": {
+          "title": "1. Editeur",
+          "content": "Ce site est edite par Dimitri Bourreau, developpeur independant."
+        },
+        "hosting": {
+          "title": "2. Hebergement",
+          "content": "Ce site est heberge par Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, Etats-Unis."
+        },
+        "contact": {
+          "title": "3. Contact",
+          "content": "Pour toute question concernant ce site, vous pouvez nous contacter via les liens fournis en pied de page."
+        },
+        "cookies": {
+          "title": "4. Cookies & Traceurs",
+          "content": "Ce site n'utilise aucun cookie commercial, traceur publicitaire ou outil d'analyse. Le seul stockage local utilise concerne la preference de theme (mode clair/sombre), qui est strictement fonctionnel et ne trace pas les utilisateurs."
+        },
+        "data": {
+          "title": "5. Donnees personnelles",
+          "content": "Aucune donnee personnelle n'est collectee par ce site. Toutes les informations saisies dans l'outil restent dans le navigateur de l'utilisateur et ne sont jamais envoyees a un serveur. Les liens partages contiennent les donnees saisies encodees directement dans l'URL."
+        }
+      }
+    },
+    "backToHome": "Retour a l'accueil"
+  }
+}

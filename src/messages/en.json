@@ -1,0 +1,238 @@
+{
+  "meta": {
+    "title": "Manual of Me",
+    "description": "Create and share your professional Manual of Me"
+  },
+  "header": {
+    "title": "Manual of Me"
+  },
+  "editor": {
+    "title": "Build your manual",
+    "subtitle": "Fill in as much or as little as you want. Everything is optional.",
+    "identity": {
+      "title": "Identity",
+      "name": "Your name",
+      "namePlaceholder": "e.g. Alex Johnson",
+      "role": "Your role",
+      "rolePlaceholder": "e.g. Product Designer",
+      "pronouns": "Pronouns",
+      "pronounsPlaceholder": "e.g. she/her, he/him, they/them"
+    },
+    "communication": {
+      "title": "Communication",
+      "preferredChannels": "Preferred channels",
+      "channelOptions": {
+        "slack": "Slack / Teams",
+        "email": "Email",
+        "video": "Video call",
+        "inPerson": "In person",
+        "phone": "Phone"
+      },
+      "responseTime": "Typical response time",
+      "responseOptions": {
+        "immediate": "Within minutes",
+        "withinHour": "Within an hour",
+        "sameDay": "Same day",
+        "nextDay": "Next business day"
+      },
+      "meetingPreference": "Meeting preference",
+      "meetingOptions": {
+        "minimal": "As few as possible",
+        "asNeeded": "Only when needed",
+        "regular": "Regular check-ins are great",
+        "loveThem": "I thrive in meetings"
+      }
+    },
+    "workStyle": {
+      "title": "Work Style",
+      "peakHours": "Peak productivity hours",
+      "peakOptions": {
+        "earlyMorning": "Early morning (6-9)",
+        "morning": "Morning (9-12)",
+        "afternoon": "Afternoon (12-17)",
+        "evening": "Evening (17-21)",
+        "night": "Night owl (21+)"
+      },
+      "deepWorkNeeds": "Deep work needs",
+      "deepWorkPlaceholder": "e.g. I need 2-3 hours of uninterrupted focus in the morning",
+      "collaborationStyle": "Collaboration style",
+      "collaborationOptions": {
+        "solo": "Mostly solo, sync when needed",
+        "pair": "Love pairing and brainstorming",
+        "mixed": "A healthy mix of both",
+        "async": "Prefer async collaboration"
+      }
+    },
+    "feedback": {
+      "title": "Feedback",
+      "giveFeedback": "How I give feedback",
+      "giveFeedbackPlaceholder": "e.g. I tend to be direct but always with good intentions",
+      "receiveFeedback": "How I prefer to receive feedback",
+      "receiveFeedbackPlaceholder": "e.g. I appreciate written feedback so I can process it"
+    },
+    "values": {
+      "title": "Values & Motivations",
+      "values": "Core values",
+      "valueOptions": {
+        "transparency": "Transparency",
+        "autonomy": "Autonomy",
+        "collaboration": "Collaboration",
+        "creativity": "Creativity",
+        "impact": "Impact",
+        "growth": "Growth",
+        "balance": "Work-life balance",
+        "quality": "Quality",
+        "empathy": "Empathy",
+        "innovation": "Innovation"
+      },
+      "motivations": "What motivates me",
+      "motivationsPlaceholder": "e.g. Solving complex problems and seeing the impact of my work"
+    },
+    "strengths": {
+      "title": "Strengths & Growth",
+      "strengths": "My strengths",
+      "strengthOptions": {
+        "strategic": "Strategic thinking",
+        "communication": "Communication",
+        "technical": "Technical skills",
+        "leadership": "Leadership",
+        "creativity": "Creativity",
+        "organization": "Organization",
+        "empathy": "Empathy",
+        "problemSolving": "Problem solving",
+        "adaptability": "Adaptability",
+        "mentoring": "Mentoring"
+      },
+      "growthAreas": "Areas I'm growing in",
+      "growthOptions": {
+        "publicSpeaking": "Public speaking",
+        "delegation": "Delegation",
+        "patience": "Patience",
+        "boundaries": "Setting boundaries",
+        "networking": "Networking",
+        "writing": "Technical writing",
+        "leadership": "Leadership",
+        "timeManagement": "Time management"
+      }
+    },
+    "quirks": {
+      "title": "About Me",
+      "quirks": "Quirks & things to know",
+      "quirksPlaceholder": "e.g. I think out loud — my first idea isn't always my final answer",
+      "funFacts": "Fun facts",
+      "funFactsPlaceholder": "e.g. I'm a coffee snob and I have a cat named Pixel"
+    },
+    "help": {
+      "title": "Working Together",
+      "howToHelpMe": "How to help me",
+      "howToHelpMePlaceholder": "e.g. Give me context before asking for a decision",
+      "howICanHelpYou": "How I can help you",
+      "howICanHelpYouPlaceholder": "e.g. I'm great at breaking down complex problems"
+    },
+    "palette": {
+      "title": "Theme",
+      "choose": "Choose a color palette"
+    },
+    "photo": {
+      "title": "Photo",
+      "upload": "Upload a photo",
+      "remove": "Remove",
+      "notInLink": "Photos are not included in shareable links"
+    }
+  },
+  "preview": {
+    "title": "Preview",
+    "empty": "Start filling in the form to see your manual come to life",
+    "communication": "Communication",
+    "workStyle": "Work Style",
+    "feedback": "Feedback",
+    "values": "Values & Motivations",
+    "strengths": "Strengths & Growth",
+    "quirks": "About Me",
+    "help": "Working Together",
+    "channels": "Preferred channels",
+    "responseTime": "Response time",
+    "meetings": "Meetings",
+    "peakHours": "Peak hours",
+    "deepWork": "Deep work",
+    "collaboration": "Collaboration",
+    "giveFeedback": "How I give feedback",
+    "receiveFeedback": "How I receive feedback",
+    "coreValues": "Core values",
+    "motivations": "Motivations",
+    "myStrengths": "Strengths",
+    "growthAreas": "Growth areas",
+    "quirksLabel": "Things to know",
+    "funFacts": "Fun facts",
+    "howToHelpMe": "How to help me",
+    "howICanHelpYou": "How I can help you"
+  },
+  "export": {
+    "downloadImage": "Download as image",
+    "copyLink": "Copy shareable link",
+    "copied": "Link copied to clipboard!",
+    "downloading": "Generating image..."
+  },
+  "footer": {
+    "madeBy": "Made by",
+    "legal": "Legal",
+    "cgv": "Terms of Use",
+    "mentions": "Legal Notice",
+    "allRightsReserved": "All rights reserved"
+  },
+  "legal": {
+    "cgv": {
+      "title": "Terms of Use",
+      "lastUpdated": "Last updated: March 2026",
+      "sections": {
+        "object": {
+          "title": "1. Purpose",
+          "content": "Manual of Me is a free online tool that allows users to create and share a professional personal manual. The service is provided as-is, free of charge, with no account creation required."
+        },
+        "data": {
+          "title": "2. Data & Privacy",
+          "content": "No personal data is collected, stored, or processed on our servers. All data entered by users remains exclusively in their browser (URL parameters and local session). No commercial cookies, no analytics trackers, and no third-party data sharing. Photos uploaded are stored in the browser session only and are never transmitted to any server."
+        },
+        "intellectual": {
+          "title": "3. Intellectual Property",
+          "content": "The content generated by users through the tool belongs entirely to the users. The tool's interface, design, and source code remain the intellectual property of their author."
+        },
+        "liability": {
+          "title": "4. Limitation of Liability",
+          "content": "The service is provided as-is without any warranty. The author cannot be held responsible for any loss of data or any consequence arising from the use of the tool."
+        },
+        "modifications": {
+          "title": "5. Modifications",
+          "content": "These terms may be updated at any time. Continued use of the service after changes constitutes acceptance of the new terms."
+        }
+      }
+    },
+    "mentions": {
+      "title": "Legal Notice",
+      "lastUpdated": "Last updated: March 2026",
+      "sections": {
+        "editor": {
+          "title": "1. Publisher",
+          "content": "This website is published by Dimitri Bourreau, independent developer."
+        },
+        "hosting": {
+          "title": "2. Hosting",
+          "content": "This website is hosted by Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, United States."
+        },
+        "contact": {
+          "title": "3. Contact",
+          "content": "For any questions regarding this website, you can reach out through the links provided in the footer."
+        },
+        "cookies": {
+          "title": "4. Cookies & Tracking",
+          "content": "This website does not use any commercial cookies, advertising trackers, or analytics tools. The only local storage used is for theme preference (light/dark mode), which is strictly functional and does not track users."
+        },
+        "data": {
+          "title": "5. Personal Data",
+          "content": "No personal data is collected by this website. All information entered in the tool stays in the user's browser and is never sent to any server. Shared links contain the entered data encoded directly in the URL."
+        }
+      }
+    },
+    "backToHome": "Back to home"
+  }
+}
